@@ -3,4 +3,3 @@
 - 🌱 I’m currently learning, vue js and django, sometimes i like to read books about algorythms
 - 💞️ I’m looking to collaborate on frontend & backend developing
 - 📫 How to reach me: TG: @SSSCKRICH VK: https://vk.com/sckrrrich E-mail: sinukovdan@mail.ru
-- ⚡ Fun fact: I like video games, I like to make a 3d funny characters
